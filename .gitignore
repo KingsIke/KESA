@@ -1,6 +1,4 @@
-.env
 /node_modules
-.vscode
 yardoc
 yarn-error.log
 yarn.lock
@@ -8,3 +6,4 @@ yarn.lock
 dist
 kesa.sqlite
 ```
+config.bat

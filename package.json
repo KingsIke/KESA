@@ -4,7 +4,7 @@
   "main": "src/app.ts",
   "license": "MIT",
   "scripts": {
-    "start": "ts-node src/app.ts",
+    "start": "node init && ts-node src/app.ts",
     "compile": "tsc -w",
     "decagon": "nodemon dist/app.js"
   },
